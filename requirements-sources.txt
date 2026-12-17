@@ -1,0 +1,4 @@
+requests==2.32.5
+pypdfium2==5.15.2
+openpyxl==3.1.5
+xlrd==2.0.2

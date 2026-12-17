@@ -1,0 +1,21 @@
+.flow{position:relative;padding:3px 0 0 17px;margin-top:15px}
+.flow:before{content:"";position:absolute;top:13px;bottom:27px;left:5px;border-left:1px solid #b9c9d7}
+.tick{display:grid;position:relative;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;margin-bottom:17px}
+.tick:last-child{margin-bottom:4px}
+.tick:before{position:absolute;left:-17px;top:7px;content:"";width:8px;height:8px;border-radius:20px;border:2px solid white;background:var(--muted);outline:1px solid var(--muted)}
+.tick.current:before{background:var(--accent);outline:1px solid var(--accent)}
+.tick.current b,.tick.current strong{color:var(--accent)}
+.tick span{font-size:13px;color:var(--soft);grid-column:1/-1}
+.tick strong{font-size:16px;font-weight:650}
+.tick b{font-size:14px}
+.slices,.barlabels{display:flex;font-size:13px;margin-top:14px;gap:2px}
+.slices{height:14px;overflow:hidden;border-radius:5px}
+.barlabels{gap:8px 16px;flex-wrap:wrap;margin-top:8px}
+.barlabels b{margin-right:6px}
+.barlabels span{display:flex;align-items:center}
+.barlabels i{width:9px;height:9px;border-radius:50%;margin-right:6px}
+.goodtext{color:var(--good)}.badtext{color:var(--bad)}
+.panel h3+.minirow{margin-top:17px}
+.panel h3, .flow{letter-spacing:0}
+@media(max-width:550px){.tick strong{font-size:15px}.stats{grid-template-columns:repeat(auto-fit,minmax(min(118px,100%),1fr))}.stat b{font-size:24px}.caption{overflow-wrap:anywhere}}
+@media(min-width:930px){.ledger .stat b{font-size:28px}.ledger .stats{grid-template-columns:1fr 1fr 1fr}}

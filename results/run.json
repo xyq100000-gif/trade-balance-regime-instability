@@ -1,0 +1,72 @@
+{
+  "unit": "USD billions, signed balance",
+  "sources": {
+    "ft900_issues": 298,
+    "advance_reports": 117,
+    "vintage_observations": 9079
+  },
+  "development": [
+    "2012-01",
+    "2017-12"
+  ],
+  "evaluation": [
+    "2019-01",
+    "2026-10"
+  ],
+  "target_months": 94,
+  "horizons": [
+    1,
+    3,
+    6,
+    12
+  ],
+  "development_choice": {
+    "point": "median6",
+    "interval": "errors36",
+    "development_mae": {
+      "last": 4.00315625,
+      "seasonal": 4.336888888888889,
+      "mean3": 3.614520833333333,
+      "mean12": 3.5544652777777777,
+      "median6": 3.5093802083333334,
+      "blend": 3.5619224537037035,
+      "sarima": 3.8658092842028733
+    },
+    "development_scores": {
+      "errors60": 35.60473958333333,
+      "errors36": 28.656190972222216,
+      "scaled60": 48.49605266065649
+    }
+  },
+  "primary_fits": {
+    "fits": 262,
+    "optimizers": {
+      "lbfgs": 262
+    },
+    "warnings": {}
+  },
+  "first_only_fits": {
+    "fits": 262,
+    "optimizers": {
+      "lbfgs": 262
+    },
+    "warnings": {}
+  },
+  "paired_revisions": {
+    "first_month": "2019-01",
+    "last_month": "2025-10",
+    "n": 82,
+    "mae": 2.152158536585365,
+    "rmse": 2.6590745157832267,
+    "bias": 0.902695121951219,
+    "largest_month": "2025-10",
+    "largest_change": -8.026,
+    "min_elapsed_days": 321,
+    "max_elapsed_days": 407
+  },
+  "cutoff": "2026-12-08",
+  "block_resampling": {
+    "seed": 7021,
+    "draws": 5000
+  }
+}

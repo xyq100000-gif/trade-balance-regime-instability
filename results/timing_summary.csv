@@ -1,0 +1,5 @@
+horizon,n,before_start,within_month,after_close,median_days_to_start,min_days_to_release,median_days_to_release,max_days_to_release
+1,94,0,0,94,-35.000000000,21,29.000000000,76
+3,94,89,5,0,26.000000000,63,91.000000000,139
+6,94,94,0,0,117.000000000,134,182.000000000,230
+12,94,94,0,0,300.000000000,321,365.000000000,407
