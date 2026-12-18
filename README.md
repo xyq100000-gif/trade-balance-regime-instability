@@ -54,7 +54,7 @@ The final command rebuilds the bilingual viewer in memory and compares it to the
 
 ## Project history
 
-The earlier project examined SARIMA instability and the 2025 path. The new study reconstructs the monthly information set from official publications. It uses a different data extract and scoring protocol. The 2025 outcomes were already known when this follow-up began. This follow-up was developed with AI assistance.
+The earlier project examined SARIMA instability and the 2025 path. The new study reconstructs the monthly information set from official publications. It uses a different data extract and scoring protocol. The 2025 outcomes were already known when this follow-up began.
 
 [Original study](https://github.com/xyq100000-gif/trade-balance-regime-instability/tree/archive-v1-trade-study) · [Original commit](https://github.com/xyq100000-gif/trade-balance-regime-instability/commit/09060086447d98b0d13c86c935eb6a05bc25b0e1)
 
