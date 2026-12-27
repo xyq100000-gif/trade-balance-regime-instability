@@ -10,6 +10,10 @@ Open the downloaded **index.html** in a browser. Inspect any of 94 calendar entr
 
 ![Day-28 US trade briefing with the January 2025 publication sequence and the three historical deadlines](reports/dashboard.png)
 
+## When is a correction worth sending?
+
+[Revision budget study](studies/revision-budget/) — A policy allowing one correction per calendar quarter reduced mean absolute error by 24.0% in a 46-month replay. Grouping by the month being estimated instead changed five decisions.
+
 ## What changed at the deadline?
 
 Take the preliminary goods balance and add the median gap between the first total and the advance balance over six previously published pairs. The gap absorbs services, basis differences and revisions. With no timely signal, keep the estimate from the latest available monthly report. The deadline is measured in calendar days after month end.
